@@ -1,0 +1,43 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"tl_terrain_2",
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"world_2","closed_edge":false,"name":"world_2","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[
+        21,27,26,10,7,35,11,14,8,29,36,13,30,32,33,16,20,83,64,70,2,67,68,71,22,65,84,90,40,87,86,89,24,78,1,
+        73,3,74,41,93,39,92,5,77,43,79,81,
+      ],},
+  ],
+  "macroPageTiles":{
+    "SerialiseHeight":0,
+    "SerialiseWidth":0,
+    "TileSerialiseData":[],
+  },
+  "name":"tl_terrain_2",
+  "out_columns":10,
+  "out_tilehborder":0,
+  "out_tilevborder":0,
+  "parent":{
+    "name":"Tile Sets",
+    "path":"folders/Tile Sets.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"spr_tileset_2",
+    "path":"sprites/spr_tileset_2/spr_tileset_2.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":32,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":32,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":95,
+}
