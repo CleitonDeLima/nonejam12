@@ -1,0 +1,1 @@
+image_xscale = lerp(image_xscale, 2.5, 0.1);
