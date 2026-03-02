@@ -16,3 +16,5 @@ global.time_travel = false;
 global.checkpoint_index = -1;
 global.checkpoint_x = 0;
 global.checkpoint_y = 0;
+
+global.game_timer = 1;
